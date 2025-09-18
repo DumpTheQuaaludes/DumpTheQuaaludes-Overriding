@@ -14,6 +14,7 @@
  * and the inherited sound() method will be overriden automatically.
  *
  * The only requirement to pass the tests is to override the sound() method in this class.
+ * :^)
  */
 public class Shiba extends Dog{
 
